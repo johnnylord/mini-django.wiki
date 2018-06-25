@@ -16,7 +16,7 @@ class MiddlewareMixin:
             response = self.process_response(request, response)
         return response
 ```
-<br>
+######
  **get_response()** 是一個可以呼叫的Object，有可能是下一層的Middleware或是處理views和url的function，使用者可以不用清楚的知道他實際是什麼
 
 ## __init__(get_response)
