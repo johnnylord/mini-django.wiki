@@ -1,4 +1,4 @@
-# 如何寫出自己的Middleware
+# 如何建立自己的Middleware
 Middleware是用對來對於Request/Response做處理的，使用者可以透過繼承Middleware的Interface--MiddlewareMixin來時做出屬於自己的Middleware
 ```python=
 class MiddlewareMixin:
@@ -31,7 +31,7 @@ Middleware在建立時，一定需要接受一個get_response的object。
  **request** 是一個WSGIRequest物件， **exception** 是一個由server內部arise的一個exception
  **process_exception** 當程式內部出現錯誤而產生exception時，可以透過定義process_exception來決定要如何處理exception
 
-# 要怎麼啟用自己定義的Middleware
+# 如何啟用自己定義的Middleware
 需要將使用者自己定義的Middleware，加到在settings.py中MIDDLEWARE的list中，
 <br>
 ```python=
