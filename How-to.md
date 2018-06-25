@@ -41,5 +41,9 @@ MIDDLEWARE = [
 ]
 ```
 <br>
-在這個list中，每一個component都是一個用來表示Middleware object路徑的字串，當執行**python manage.py runserver**時，便會將這個list的所有component載入並且串接在一起。
+在這個list中，每一個component都是一個用來表示Middleware object路徑的字串，當執行
+```
+python manage.py runserver
+```
+時，便會將這個list的所有component載入並且串接在一起。
 
