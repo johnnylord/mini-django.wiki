@@ -64,3 +64,9 @@ urlpatterns = [
 <link rel='stylesheet' type='text/css' href="{% static 'style.css' %}">
 ```
 當template engine在編譯template file的時候，會將{% static 'style.css' %}編譯成實際的路徑，而編譯成的路徑便會優先尋找application/static/資料夾下的static file，因此使用者需要先在application/資料夾中新增static/的資料夾，並在內部創立 ***style.css***，或是 ***test.js*** (剛剛在index.html中所引用)
+
+# Runserver
+以上設定都完成之後便可以將mini-django run起來看看囉！
+```
+python manage runserver
+```
