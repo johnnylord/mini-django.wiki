@@ -1,13 +1,13 @@
 # 創立專案
 ```
-python manage startproject
+python manage.py startproject
 ```
 透過這個指令可以在當前目錄下創立一個mini-django的專案，裡面主要有一個 ***settings.py*** 和 ***urls.py***
 * settings.py
     * 包含著目前此專案的設定
 # 創立application
 ```
-python manage startapp
+python manage.py startapp
 ```
 透過這個指令創建application,application可以讓讓使用者自己定義需要對request做甚麼相對應的動作，例如跟資料庫做溝通，回傳html file
 * views.py
