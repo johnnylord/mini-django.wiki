@@ -34,7 +34,7 @@ def index(request):
 ### project/urls.py
 ```
 urlpatterns = [
-    'url(r'^',include('<application_name>.urls'))'
+    url(r'^home/',include('<application_name>.urls')),
 ]
 ```
 # Write template
@@ -51,7 +51,7 @@ urlpatterns = [
     </head>
     <body>
         <h1>{{name}}</h1>
-        {% for i in numbers %}
+        {% for i in number %}
             <h2>{{i}}</h2>
         {% endfor %}
     </body>
@@ -70,3 +70,4 @@ urlpatterns = [
 ```
 python manage runserver
 ```
+趕快去 ***http://127.0.0.1:8000/home/index/*** 檢查看看吧！
