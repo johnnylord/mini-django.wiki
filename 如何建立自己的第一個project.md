@@ -7,14 +7,14 @@ cd mini-django/
 
 # 創立專案
 ```
-python manage.py startproject
+python3 manage.py startproject
 ```
 透過這個指令可以在當前目錄下創立一個名為 **project/** 的mini-django專案，裡面主要有一個 **settings.py** 和 **urls.py**
 * settings.py
     * 包含著目前此專案的設定
 # 創立application
 ```
-python manage.py startapp
+python3 manage.py startapp
 ```
 透過這個指令創建名為 **home** 的application,application可以讓讓使用者自己定義需要對request做甚麼相對應的動作，例如跟資料庫做溝通，回傳html file
 * views.py
@@ -58,7 +58,7 @@ urlpatterns = [
 ]
 ```
 # Write template
-在template的尋找上，我們會優先尋找application下名為template的資料夾，所以你需要再application中新增 **template/** 的資料夾，並且在裡面可以撰寫自己的template，在這邊提供了最簡單的範例
+在template的尋找上，我們會優先尋找application下名為 **template** 的資料夾，所以你需要再application中新增 **template/** 的資料夾，並且在裡面可以撰寫自己的template，在這邊提供了最簡單的範例
 ### home/template/index.html
 ```
 <!DOCTYPE html>
@@ -77,17 +77,17 @@ urlpatterns = [
     </body>
 </html>
 ```
-在Mini-Django的template中，可以利用{%%}，{{}}的方式將特殊的python語法透過template engine的compile將之嵌入到html file當中，
+在Mini-Django的template中，可以利用 **{%%}** ， **{{}}** 的方式將特殊的python語法透過template engine的compile將之嵌入到html file當中，
 
 # Write Static file
 ```
 <link rel='stylesheet' type='text/css' href="{% static 'style.css' %}">
 ```
-當template engine在編譯template file的時候，會將{% static 'style.css' %}編譯成實際的路徑，而編譯成的路徑便會優先尋找 **home/static/** 資料夾下的static file，因此使用者需要先在 **home/** 資料夾中新增 **static/** 的資料夾，並在內部創立 **style.css**，或是 **test.js** (剛剛在index.html中所引用)
+當template engine在編譯template file的時候，會將 **{% static 'style.css' %}** 編譯成實際的路徑，而編譯成的路徑便會優先尋找 **home/static/** 資料夾下的static file，因此使用者需要先在 **home/** 資料夾中新增 **static/** 的資料夾，並在內部創立 **style.css**，或是 **test.js** (剛剛在index.html中所引用)
 
 # Runserver
 以上設定都完成之後便可以回到 **mini-django/** 並將mini-django run起來看看囉！
 ```
-python manage.py runserver
+python3 manage.py runserver
 ```
 趕快去 **http://127.0.0.1:8000/home/index/** 檢查看看吧！
