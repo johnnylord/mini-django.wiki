@@ -37,6 +37,7 @@ home/
 ### project/settings.py
 ```
 INSTALLED_APP = [
+    'contrib.staticfiles',
     'home',
 ]
 ```
